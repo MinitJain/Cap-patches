@@ -12,7 +12,7 @@
 		"generate-openapi": "node scripts/generate-openapi.ts"
 	},
 	"dependencies": {
-		"@effect/platform": "^0.92.1",
+		"@effect/platform": "^0.97.2",
 		"@effect/rpc": "^0.71.0",
 		"effect": "^3.18.4"
 	},
