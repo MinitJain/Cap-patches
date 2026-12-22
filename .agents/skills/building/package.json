@@ -6,8 +6,8 @@
 		"test": "node --test scripts/*.test.mjs"
 	},
 	"dependencies": {
-		"@daytonaio/sdk": "0.217.0",
-		"mysql2": "3.24.4",
+		"@daytonaio/sdk": "0.242.0",
+		"mysql2": "3.25.0",
 		"playwright-core": "1.62.1"
 	}
 }
